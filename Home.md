@@ -4,9 +4,9 @@
 
 Duration (avg): 
 
-- SnapKit: `7.004560013`s
-- Driftwood: `3.488324417`s
-- Frame: `0.318233451`s
+- SnapKit: `7.005`s
+- Driftwood: `3.488`s
+- Frame: `0.318`s
 
 $\frac{Driftwood}{SnapKit}=0.498$
 
