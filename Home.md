@@ -10,7 +10,7 @@ Duration (avg):
 
 $\frac{Driftwood}{SnapKit}=0.498$
 
-Memory usage (avg): 
+Peak memory usage (avg): 
 
 - SnapKit: `951.4`MB
 - Driftwood: `741.13`MB
