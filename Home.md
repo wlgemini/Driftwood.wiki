@@ -16,4 +16,4 @@ Memory usage (avg):
 - Driftwood: `741.13`MB
 - Frame: `154.64`MB
 
-> Driftwood/SnapKit: `73.6`%
+> (Driftwood - Frame)/(SnapKit - Frame): `73.6`%
