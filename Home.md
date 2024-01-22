@@ -8,7 +8,7 @@ Duration (avg):
 - Driftwood: `3.488324417`s
 - Frame: `0.318233451`s
 
-> Driftwood/SnapKit: `49.8`%
+$\frac{Driftwood}{SnapKit}=0.498$
 
 Memory usage (avg): 
 
@@ -16,4 +16,4 @@ Memory usage (avg):
 - Driftwood: `741.13`MB
 - Frame: `154.64`MB
 
-> (Driftwood - Frame)/(SnapKit - Frame): `73.6`%
+$\frac{Driftwood - Frame}{SnapKit - Frame}=0.736$
