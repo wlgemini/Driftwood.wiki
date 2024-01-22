@@ -1,6 +1,6 @@
 ## Benchmark
 
-`make constraints view1 to view2` x `10_0000` times
+**Make constraints view1 to view2** x `10_0000` times
 
 Duration (avg): 
 
