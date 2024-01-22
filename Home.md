@@ -1,6 +1,15 @@
-Benchmark: `make constraints view1 to view2` x `10_0000` times
+## Benchmark
 
-- SnapKit: avg `7.004560013`s
-- Driftwood: avg `3.488324417`s
+`make constraints view1 to view2` x `10_0000` times
 
-delta: `49.8%`
+Duration (avg): 
+
+- SnapKit: `7.004560013`s
+- Driftwood: `3.488324417`s
+- Frame: `0.318233451`s
+
+Memory usage (avg): 
+
+- SnapKit: `951.4`MB
+- Driftwood: `741.13`MB
+- Frame: `154.64`MB
